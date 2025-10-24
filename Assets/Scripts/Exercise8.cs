@@ -16,7 +16,7 @@ public class Exercise8 : MonoBehaviour
         {
             Debug.Log("Il tuo voto con il sistema americano e' 'A'");
         }
-        else if (voto == 8 && voto == 7)
+        else if (voto == 8 || voto == 7)
         {
             Debug.Log("Il tuo voto con il sistema americano e' 'B'");
         }
